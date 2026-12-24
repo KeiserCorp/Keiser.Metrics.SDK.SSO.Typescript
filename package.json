@@ -1,6 +1,6 @@
 {
   "name": "@keiser/metrics-sdk-sso-typescript",
-  "version": "5.11.0",
+  "version": "5.11.1",
   "engines": {
     "node": ">=22.11"
   },
